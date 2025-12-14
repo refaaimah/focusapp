@@ -75,7 +75,7 @@ export default function ReportsScreen() {
           <Text style={styles.chartTitle}>Division</Text>
           {pieData.length > 0 ? (
             <PieChart
-              data={pieData}
+              data={pieData}//s
               width={screenWidth - 64}
               height={220}
               accessor="population"
